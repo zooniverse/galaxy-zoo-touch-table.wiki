@@ -15,3 +15,6 @@ There are several steps to follow when adding new subjects to the table.
 * **Production**: GZ_Production_Subjects.db
 
 Your local database should be ready to go. If the database classification counts accidentally get wiped, the counts for both total answers and individual answers should be updated by Caesar. Classification counts and answer tallies for each subject are queried from Caesar when moving to a new cutout on the table. The local database is updated with these counts if they appear different from the local DB.
+
+## Adding subjects locally
+There is some information on the README about adding subjects locally. Local subjects are not necessary for the app to run, but doing so will improve performance. Local subjects were added to reduce the dependency on Panoptes to fetch subject images. However, if a subject is missing locally, the app will fall back on fetching the subject from Panoptes.

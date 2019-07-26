@@ -5,14 +5,14 @@ There are several steps to follow when adding new subjects to the table.
 
 2. **Extract your subject set from export.** You'll need to export the subject set(s) you want to put on the table from the aforementioned export and put those into a database for the table to use. There's a script that can do just this under the [data digging repo](https://github.com/zooniverse/Data-digging) under example_scripts/galaxy_zoo_touch_table/prepare_db_from_classification_export.py. Don't forget to change two items in the script:
 
-* Use the correct .csv title for your data export on the `.read_csv()` line
-* Insert the subject set(s) you wish to extract for the `subject_set_ids` array
-* You may need to use `python` if `python3` isn't executing on the command line. The script should create a new .csv that is ready for importing into a local db.
+     * Use the correct .csv title for your data export on the `.read_csv()` line
+     * Insert the subject set(s) you wish to extract for the `subject_set_ids` array
+     * You may need to use `python` if `python3` isn't executing on the command line. The script should create a new .csv that is ready for importing into a local db.
 
 3. **Create a local DB using the newly created CSV.** Use any SQL db creator (there is a good one linked on this README) to import the CSV you created into a SQL table. _Important_: The table should be named Subjects and follow the schema on this repo's README. Don't forget to put the created .db file into the "documents" folder of your computer with the correct name: 
 
-* **Staging**: GZ_Staging_Subjects.db
-* **Production**: GZ_Production_Subjects.db
+     * **Staging**: GZ_Staging_Subjects.db
+     * **Production**: GZ_Production_Subjects.db
 
 Your local database should be ready to go. If the database classification counts accidentally get wiped, the counts for both total answers and individual answers should be updated by Caesar. Classification counts and answer tallies for each subject are queried from Caesar when moving to a new cutout on the table. The local database is updated with these counts if they appear different from the local DB.
 

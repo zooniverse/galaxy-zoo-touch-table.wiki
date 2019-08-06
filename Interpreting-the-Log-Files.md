@@ -8,13 +8,14 @@ The app creates a new log file on startup titled after the current date (ex: `lo
 **subjectID** = Subject id of the current subject. Ex: `30085052`, if available  
 **state** = State of the classifier at the time of event. Ex: `Summary` or `Classifier`. `Summary` denotes the classifier is currently on the classification summary screen showing answer counts while `Classifier` denotes the classifier is currently showing the current subject with three answer buttons.  
 **context** = Extra event-specific information accompanying each event.   
-**peer** = When sending notifications, this column contains the name of the user receiving notifications. Ex: `GreenUser`
+**peer** = When sending notifications, this column contains the name of the user receiving notifications. Ex: `GreenUser`  
+**answer** = When submitting a classification, this column records the answer selected
 
-| time  | event  | user  | subjectID  | state  | context  | peer  |
-|---|---|---|---|---|---|---|
-| x  | Log_Started  |   |   |   | timestamp Ex: `13:42:04`  |   |
-| x  | Open_Classifier  | x  |   |   |   |   |
-| x  | Drag_Galaxy  |   | x  |   |   |   |
+| time  | event  | user  | subjectID  | state  | context  | peer  | answer  |
+|---|---|---|---|---|---|---|---|
+| x  | Log_Started  |   |   |   |   |   |   |
+| x  | Open_Classifier  | x  |   |   |   |   |   |
+| x  | Drag_Galaxy  |   | x  |   |   |   |   |
 | x  | Drop_Galaxy  | x  | x  | x  |   |   |
 | x  | Move_Map  |   |   |   | direction moved Ex: `North`  |   |
 | x  | Scroll_To_Bottom  | x  |   |   |   |   |
@@ -37,12 +38,12 @@ The app creates a new log file on startup titled after the current date (ex: `lo
 | x  | Dismiss_Still_There  | x  |   | x  |   |   |
 | x  | Close_From_Still_There  | x  |   | x  |   |   |
 | x  | Close_Timeout  | x  |   | x  |   |   |
-| x  | Submit_Classification  | x  | x  | x  | total number of classifications from user Ex: `6`  |   |
+| x  | Submit_Classification  | x  | x  | x  | total number of classifications from user Ex: `6`  |   | x  |
 | x  | Random_Galaxy  | x  | x  |   |   |   |
 | x  | Choose_Galaxy  | x  |   |   |   |   |
 | x  | Toggle_Leveler  | x  | x  | x  |   |   |
 | x  | Tap_Drop_Zone  | x  | x  |   |   |   |
-| x  | Log_Ended  |   |   |   | timestamp Ex: `18:00:00`  |   |
+| x  | Log_Ended  |   |   |   |   |   |
 
 ### Context
 * **Log_Started**: The app has started with logging beginning immediately.  

@@ -1,3 +1,5 @@
+See https://drive.google.com/drive/folders/1g-zzXRFr9ojx8DA998sIo_QKHNWM13Lp
+
 ## Interpreting the Log Files
 The app creates a new log file on startup titled after the current date (ex: `log_7-31-2019_0.csv`) with the final number reflecting the number of log files for the day. This document includes information logged with each event as well as context for when each event would occur.
 

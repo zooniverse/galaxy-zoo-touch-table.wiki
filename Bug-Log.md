@@ -1,4 +1,4 @@
-_Created August 22, 2019_
+_Created August 22, 2019_   
 This chart is an effort to track bugs as they appear so we are aware of discrepancies in the logs when analyzing data.
 
 | Dates | Affected Item | Notes |

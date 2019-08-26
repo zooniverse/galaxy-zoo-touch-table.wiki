@@ -4,3 +4,4 @@ This chart is an effort to track bugs as they appear so we are aware of discrepa
 | Dates | Affected Item | Notes |
 | --- | --- | --- |
 | **Aug 19, 2019** (11:37am) - **Aug 21, 2019** (6:00pm) | Classification counts | Classification counts were not resetting each time the classifier closed. This results in an inaccurate classification count in the "context" column during the `Submit_Classification` event.
+| **Jul 15 2019** - **Aug 21, 2019** (6:00pm) | Open_Classifier | The Open_Classifier event was triggering each time a user pressed the "Start" button, which could happen multiple times before the button disappeared from view. This could lead to multiple Open_Classifier events in a row for the same user.

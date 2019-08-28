@@ -34,12 +34,12 @@ The app creates a new log file on startup titled after the current date (ex: `lo
 | x  | Decline_Galaxy  | x  | x  | x  |   | x  |
 | x  | Helped_User  | x  | x  |   |   | x  |
 | x  | Intent  | x  | x  | x  |   |   |
-| x  | Close_And_End  | x  | x  | x  |   |   |
+| x  | Close_And_End  | x  | x  | x  | session time Ex: 00:04:19  |   |
 | x  | Keep_Classifying  | x  |   | x  |   |   |
 | x  | Hide_Close_Confirmation  | x  | x  | x  |   |   |
 | x  | Dismiss_Still_There  | x  |   | x  |   |   |
-| x  | Close_From_Still_There  | x  |   | x  |   |   |
-| x  | Close_Timeout  | x  |   | x  |   |   |
+| x  | Close_From_Still_There  | x  |   | x  | session time Ex: 00:04:19  |   |
+| x  | Close_Timeout  | x  |   | x  | session time Ex: 00:04:19  |   |
 | x  | Submit_Classification  | x  | x  | x  | total number of classifications from user Ex: `6`  |   | x  |
 | x  | Random_Galaxy  | x  | x  |   |   |   |
 | x  | Choose_Galaxy  | x  |   |   |   |   |

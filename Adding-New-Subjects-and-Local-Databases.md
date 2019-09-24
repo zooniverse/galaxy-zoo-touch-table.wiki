@@ -3,7 +3,7 @@ There are several steps to follow when adding new subjects to the table.
 ## Creating a Local Database for the Subjects
 1. **Download a subject export .csv for the Galaxy Zoo project.** This can be done through the Python client and also on the project builder page under data exports, "Request new subject export". 
 
-2. **Extract your subject set from export.** You'll need to export the subject set(s) you want to put on the table from the aforementioned export and put those into a database for the table to use. There's a script that can do just this under the [data digging repo](https://github.com/zooniverse/Data-digging) under example_scripts/galaxy_zoo_touch_table/prepare_db_from_classification_export.py. Don't forget to change two items in the script:
+2. **Extract your subject set from export.** You'll need to export the subject set(s) you want to put on the table from the aforementioned export and put those into a database for the table to use. There's a [script](https://github.com/zooniverse/Data-digging/blob/master/example_scripts/galaxy_zoo_touch_table/prepare_db_from_classification_export.py) that can do just this under the [data digging repo](https://github.com/zooniverse/Data-digging). Don't forget to change two items in the script:
 
      * Use the correct .csv title for your data export on the `.read_csv()` line
      * Insert the subject set(s) you wish to extract for the `subject_set_ids` array

@@ -14,7 +14,13 @@ There are several steps to follow when adding new subjects to the table.
      * **Staging**: GZ_Staging_Subjects.db
      * **Production**: GZ_Production_Subjects.db
 
-Your local database should be ready to go. If the database classification counts accidentally get wiped, the counts for both total answers and individual answers should be updated by Caesar. Classification counts and answer tallies for each subject are queried from Caesar when moving to a new cutout on the table. The local database is updated with these counts if they appear different from the local DB.
+When adding new subjects to an existing DB, it's no problem if you need to delete the older Subjects database table on your system to import the updated CSV, thus creating a new Subjects table. If the subject CSV from Panoptes is recent, it should contain updated `classification_counts`. Also, Caesar will update answer tallies and classification counts when subjects are refreshed.
+
+Your local database should be ready to go! If the database classification counts accidentally get wiped, the counts for both total answers and individual answers should be updated by Caesar. Classification counts and answer tallies for each subject are queried from Caesar when moving to a new cutout on the table. The local database is updated with these counts if they appear different from the local DB.
+
+### Gotchas!
+- When importing a .csv into a database, make sure the option to mark "first row as database columns" (or something similar) is selected.
+- Make sure `subject_id` is identified as TEXT in the database! Sometimes, importing from a .csv will automatically mark the column as INTEGER, which will crash the app.
 
 ## Adding subjects locally
 There is some information on the README about adding subjects locally. Local subjects are not necessary for the app to run, but doing so will improve performance. Local subjects were added to reduce the dependency on Panoptes to fetch subject images. However, if a subject is missing locally, the app will fall back on fetching the subject from Panoptes.

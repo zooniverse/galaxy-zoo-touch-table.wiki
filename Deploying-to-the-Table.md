@@ -2,7 +2,7 @@ Deploying to the table is a bit convoluted as we are using ClickOnce to deploy i
 
 ## Publishing a New Version of the App
 
-_Prerequisites_: Google Drive File Stream
+_Prerequisites_: Google Drive File Stream (make sure the touch table is logged into your Zoonivese Google Drive account and you can access the touchtable folder)
 
 1. You will likely need a copy of the app key to publish the app. You can obtain this from Will Granger [(will@zooniverse.org)](mailto:will@zooniverse.org). 
 

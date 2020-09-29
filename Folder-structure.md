@@ -38,3 +38,19 @@ Check out the `GetSpaceCutout` [function](https://github.com/zooniverse/galaxy-z
 
 ### Styles
 This isn't a huge folder, but it contains styles for buttons commonly used throughout the app as well of color constantly that are referenced numerous times. Many of the view styles are contained within the view itself. Eg: Notice how the `CloseConfirmation.xaml` have it's own [resources](https://github.com/zooniverse/galaxy-zoo-touch-table/blob/master/GalaxyZooTouchTable/GalaxyZooTouchTable/Views/CloseConfirmation.xaml#L12) section that contains styling for that element. Elements can be styled this way within the element itself, or it can reference a common element [like so.](https://github.com/zooniverse/galaxy-zoo-touch-table/blob/c117842865de3ec3e859ba73828f5d7b5307564b/GalaxyZooTouchTable/GalaxyZooTouchTable/Views/DropZone.xaml#L26)
+
+### ViewModels
+This is probably the most important folder that contains a lot of the app logic. This is where you'll find some of the functionality for the classifiers, users, and galaxies. Every view model here inherits from the `ViewModel` base class. Also, it's important to note that view models must have the ability to update their properties in a way that can be reflected in the UI. This is why view model properties sometimes have the [following](https://github.com/zooniverse/galaxy-zoo-touch-table/blob/master/GalaxyZooTouchTable/GalaxyZooTouchTable/ViewModels/ClassificationPanelViewModel.cs#L108) definition:
+```
+public bool ClassifierOpen
+{
+    get => _classifierOpen;
+    set => SetProperty(ref _classifierOpen, value);
+}
+```
+The `SetProperty` definition above is available from the `ViewModelBase` and allows the UI to get the update. Without this definition, the UI would not register any property changes.
+
+### Views
+As it says, the contains all the views for the app, which are all written in XAML. This can be a difficult structure to wrap your mind around, especially since each XAML also has an accompanying `.cs` file. For the most part, that `.cs` file will not be used; however, some [files](https://github.com/zooniverse/galaxy-zoo-touch-table/blob/master/GalaxyZooTouchTable/GalaxyZooTouchTable/Views/MainWindow.xaml.cs) do make changes to the file to attach a Data Context (view model) or attach event subscriptions.
+
+It's also important to note that a lot of styling and "triggers," which should determine styling based on a property. For example, the visibility of [this](https://github.com/zooniverse/galaxy-zoo-touch-table/blob/master/GalaxyZooTouchTable/GalaxyZooTouchTable/Views/StillThereModal.xaml#L23) UI element is determined by the `IsVisible` property on the `StillThereViewModel`.
